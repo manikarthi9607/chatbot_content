@@ -1,0 +1,16 @@
+2025-09-23 22:49:15,970 | INFO | app_log | [request_id=- | mobile=-] | Logger initialized successfully
+2025-09-23 22:49:16,361 | INFO | app_log | [request_id=- | mobile=-] | Logger initialized successfully
+2025-09-23 22:49:54,286 | INFO | app_log | [request_id=- | mobile=-] | Logger initialized successfully
+2025-09-23 22:49:56,755 | INFO | app_log | [request_id=cfc03ae2-7f88-4d2a-b9c4-5995bb1048ed | mobile=-] | Updating DB config: {'dbKey': 'bob_uat', 'config': {'host': '10.250.55.124', 'port': 3306, 'user': 'bob', 'password': 'Bob@2024', 'database': 'bob_uat'}}
+2025-09-23 22:49:57,595 | INFO | app_log | [request_id=cfc03ae2-7f88-4d2a-b9c4-5995bb1048ed | mobile=-] | [DB:bob_uat] Connection pool created successfully
+2025-09-23 22:49:57,595 | INFO | app_log | [request_id=cfc03ae2-7f88-4d2a-b9c4-5995bb1048ed | mobile=-] | Config for bob_uat updated successfully
+2025-09-23 22:50:07,250 | INFO | app_log | [request_id=fcfeb6c2-5025-41e7-8d08-810c92195f5d | mobile=9876543210] | Incoming request data: {'mobileNumber': '9876543210', 'flag': 'positive_pay', 'lang': 'EN', 'dbKey': 'bob_uat'}
+2025-09-23 22:50:07,304 | INFO | app_log | [request_id=fcfeb6c2-5025-41e7-8d08-810c92195f5d | mobile=9876543210] | Data fetched successfully
+2025-09-23 23:08:04,084 | INFO | app_log | [request_id=- | mobile=-] | Logger initialized successfully
+2025-09-23 23:08:04,544 | INFO | app_log | [request_id=- | mobile=-] | Logger initialized successfully
+2025-09-23 23:08:11,331 | INFO | app_log | [request_id=ed9e1317-d3a4-4ccf-b895-1014732460be | mobile=-] | Updating DB config: {'dbKey': 'bob_uat', 'config': {'host': '10.250.55.124', 'port': 3306, 'user': 'bob', 'password': 'Bob@2024', 'database': 'bob_uat', 'pool_size': 20}}
+2025-09-23 23:08:13,204 | INFO | app_log | [request_id=ed9e1317-d3a4-4ccf-b895-1014732460be | mobile=-] | [DB:bob_uat] Connection pool created successfully
+2025-09-23 23:08:13,204 | INFO | app_log | [request_id=ed9e1317-d3a4-4ccf-b895-1014732460be | mobile=-] | Config for bob_uat updated successfully
+2025-09-23 23:56:24,663 | INFO | app_log | [request_id=- | mobile=-] | Logger initialized successfully
+2025-09-23 23:56:31,591 | INFO | app_log | [request_id=- | mobile=-] | Logger initialized successfully
+2025-09-23 23:56:32,151 | INFO | app_log | [request_id=- | mobile=-] | Logger initialized successfully

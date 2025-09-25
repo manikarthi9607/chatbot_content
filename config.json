@@ -1,0 +1,27 @@
+{
+  "db": {
+    "bob_production": {
+      "host": "10.250.55.53",
+      "port": 3306,
+      "user": "bob",
+      "password": "Bob@2024",
+      "database": "bob"
+    },
+    "bob_uat": {
+      "host": "10.250.55.124",
+      "port": 3306,
+      "user": "bob",
+      "password": "Bob@2024",
+      "database": "bob_uat",
+      "pool_size": 20
+    },
+    "bob_live": {
+      "host": "10.250.55.53",
+      "port": 3306,
+      "user": "bob",
+      "password": "Bob@2024",
+      "database": "bob",
+      "pool_size": 20
+    }
+  }
+}
